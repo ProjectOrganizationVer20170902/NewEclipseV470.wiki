@@ -1,8 +1,8 @@
 ### 開発環境構築手順<br>(開発者向け)
 - [[GitHubアカウント入手|Get-GitHub-account]]
 - [[Pleiades(eclipse)インストール|Install-Pleiades-(eclipse)]]
-- [[PCへファイルをコピー|Clone-file-to-PC]]
-- 環境構築
+- [[PCへファイルをコピー|Clone file to PC]]
+- [[環境構築|Environment]]
 - リポジトリに反映(fork)
 - リポジトリに反映(branch)
 
