@@ -1,10 +1,10 @@
 ### 開発環境構築手順<br>(開発者向け)
 - [[GitHubアカウント入手|Get-GitHub-account]]
 - [[Pleiades(eclipse)インストール|Install-Pleiades-(eclipse)]]
-- [[PCへファイルをコピー|Clone file to PC]]
+- [[PCへファイルをコピー|Clone-file-to-PC]]
 - [[環境構築|Environment]]
-- リポジトリに反映(fork)
-- リポジトリに反映(branch)
+- [[リポジトリに反映(fork)|Reflected-in-repository-(fork)]]
+- [[リポジトリに反映(branch)|Reflected-in-repository-(branch)]]
 
 ### 要件定義書
 - 作成方法
