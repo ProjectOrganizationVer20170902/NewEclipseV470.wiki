@@ -1,6 +1,6 @@
-# 手順
+## 手順
 coming soon
-# 目的
+## 目的
 coming soon
-# 詳細
+## 詳細
 coming soon
