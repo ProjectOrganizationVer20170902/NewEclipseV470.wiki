@@ -1,10 +1,19 @@
 ### 開発環境構築手順<br>(開発者向け)
 - [[GitHubアカウント入手|Get-GitHub-account]]
 - [[Pleiades(eclipse)インストール|Install-Pleiades-(eclipse)]]
+- Pleiades(eclipse)のGit設定
 - [[PCへファイルをコピー|Clone-file-to-PC]]
 - [[環境構築|Environment]]
 - [[リポジトリに反映(fork)|Reflected-in-repository-(fork)]]
 - [[リポジトリに反映(branch)|Reflected-in-repository-(branch)]]
+
+### コミュニティー
+- Issues立上げの諸注意
+- Pull request立上げの諸注意
+- Labels設定確認
+- Projects設定確認
+- Milestone設定確認
+- Assignees&Reviewers設定確認
 
 ### 要件定義書
 - [[作成方法|How-to-make-RD]]
@@ -82,7 +91,8 @@
 - 導入資源のLicense&使用方法
 - 外部資源導入チェックリスト
 
-### 開発環境構築手順(管理者向け)
+### 開発環境構築手順<br>(管理者向け)
+- Project立上げ方法
 - wikiテンプレート
 - リンク貼る時の注意
 - リポジトリ作成手順
