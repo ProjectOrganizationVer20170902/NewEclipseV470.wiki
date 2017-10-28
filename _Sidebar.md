@@ -56,7 +56,9 @@
 ### プログラムチェックリスト
 #### 環境
 - パッケージ&ファイル名
+- eclipseからの警告
 - javadoc
+- FindBugs
 - System.class
 - Class.class
 
