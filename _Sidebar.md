@@ -63,7 +63,7 @@
 - [[Class.class|Class.class]]
 
 #### DAO
-- [[dao.(database name)|dao.(database name)]]
+- [[dao.(database name)|dao.(database-name)]]
 
 #### Model
 - [[model.entity|model.entity]]
@@ -73,29 +73,29 @@
 - [[enum|enum]]
 
 #### View
-- [[WEB-INF/jsp/|WEB-INF/jsp/]]
+- [[WEB-INF/jsp/|WEBINF-jsp]]
 
 #### Controller
-- [[listener|]]
-- [[filter|]]
-- [[servlet.(filter name)|]]
+- [[listener|listener]]
+- [[filter|filter]]
+- [[servlet.(filter name)|servlet.(filter-name)]]
 
 #### error
-- [[error|]]
+- [[error|error]]
 
 #### プログラムの書き方
-- [[文字列処理|]]
-- [[日付クラス|]]
-- [[配列&コレクション|]]
-- [[ラムダ式|]]
-- [[繰り返し文|]]
-- [[変数名定義|]]
-- [[キャスト|]]
+- [[文字列処理|String-handling]]
+- [[日付クラス|Date-class]]
+- [[配列&コレクション|Arrays-Collection]]
+- [[ラムダ式|Lambda-formula]]
+- [[繰り返し文|Repetitive-statement]]
+- [[変数名定義|Variable-name-definition]]
+- [[キャスト|cast]]
 
 ### 外部資源
-- [[外部資源取り扱い手順|]]
-- [[導入資源のLicense&使用方法|]]
-- [[外部資源導入チェックリスト|]]
+- [[外部資源取り扱い手順|External-resource-handling-procedure]]
+- [[導入資源のLicense&使用方法|Introduction-resource-License-usage]]
+- [[外部資源導入チェックリスト|External-resource-introduction-checklist]]
 
 ### 開発環境構築手順<br>(管理者向け)
 - [[Project立ち上げ方法|How-to-set-up-the-project]]
