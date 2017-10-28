@@ -66,14 +66,14 @@
 - [[dao.(database name)|dao.(database name)]]
 
 #### Model
-- [[model.entity|]]
-- [[model.bo|]]
+- [[model.entity|model.entity]]
+- [[model.bo|model.bo]]
 
 #### 列挙型
-- [[enum|]]
+- [[enum|enum]]
 
 #### View
-- [[WEB-INF/jsp/|]]
+- [[WEB-INF/jsp/|WEB-INF/jsp/]]
 
 #### Controller
 - [[listener|]]
