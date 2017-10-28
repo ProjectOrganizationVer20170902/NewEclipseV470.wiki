@@ -13,7 +13,7 @@
 - [[Labels設定確認|Confirm-Labels-setting]]
 - [[Projects設定確認|Confirm-Projects-setting]]
 - [[Milestone設定確認|Confirm-Milestone-setting]]
-- [[Assignees&Reviewers設定確認|Confirm-Assignees-&-Reviewers-setting]]
+- [[Assignees&Reviewers設定確認|Confirm-Assignees-Reviewers-setting]]
 
 ### 要件定義書
 - [[作成方法|How-to-make-RD]]
