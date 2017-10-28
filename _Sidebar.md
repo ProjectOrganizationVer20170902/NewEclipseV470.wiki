@@ -99,7 +99,7 @@
 
 ### 開発環境構築手順<br>(管理者向け)
 - Project立上げ方法
-- [[wiki編集&テンプレ|Edit-wiki-&-template]]
+- [[wiki編集&テンプレ|Edit-wiki-template]]
 - [[リンク貼る時の諸注意|Notes-on-linking]]
 - リポジトリ作成手順
 - [[GitHub Flow|GitHub-Flow]]
