@@ -103,6 +103,6 @@
 - [[リンク貼る時の諸注意|Notes-on-linking]]
 - リポジトリ作成手順
 - [[GitHub Flow|GitHub-Flow]]
-- データベース作成方法
+- データベース立上げ方法
 - status API 環境構築方法
 - デプロイ方法(Heroku)
