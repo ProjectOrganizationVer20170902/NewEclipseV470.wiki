@@ -41,17 +41,17 @@
 ### プログラムテスト
 - [[作成方法|How-to-make-PT]]
 - [[作成時チェックリスト|Check-list-during-PT-creation]]
-- 実施時チェックリスト
+- [[実施時チェックリスト|Check-list-during-PG-Implementation]]
 
 ### 結合テスト
 - [[作成方法|How-to-make-IT]]
 - [[作成時チェックリスト|Check-list-during-IT-creation]]
-- 実施時チェックリスト
+- [[実施時チェックリスト|Check-list-during-IT-Implementation]]
 
 ### システムテスト
 - [[作成方法|How-to-make-ST]]
 - [[作成時チェックリスト|Check-list-during-ST-creation]]
-- 実施時チェックリスト
+- [[実施時チェックリスト|Check-list-during-ST-Implementation]]
 
 ### プログラムチェックリスト
 #### 環境
