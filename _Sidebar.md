@@ -59,11 +59,11 @@
 - [[eclipseからの警告|Warning-from-eclipse]]
 - [[Javadoc|Javadoc]]
 - [[FindBugs|FindBugs]]
-- [[System.class|System-class]]
+- [[System.class|System.class]]
 - [[Class.class|Class.class]]
 
 #### DAO
-- [[dao.(database name)|]]
+- [[dao.(database name)|dao.(database name)]]
 
 #### Model
 - [[model.entity|]]
