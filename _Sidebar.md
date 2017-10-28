@@ -98,11 +98,11 @@
 - 外部資源導入チェックリスト
 
 ### 開発環境構築手順<br>(管理者向け)
-- Project立上げ方法
+- [[Project立ち上げ方法|How-to-set-up-the-project]]
 - [[wiki編集&テンプレ|Edit-wiki-template]]
 - [[リンク貼る時の諸注意|Notes-on-linking]]
-- リポジトリ作成手順
+- [[リポジトリ作成手順|Repository-creation-procedure]]
 - [[GitHub Flow|GitHub-Flow]]
-- データベース立上げ方法
-- status API 環境構築方法
-- デプロイ方法(Heroku)
+- [[データベース立ち上げ方法|How-to-set-up-Database]]
+- [[status API 環境構築方法|How-to-set-up-status-API-environment-construction]]
+- [[デプロイ方法(Heroku)|How-to-set-up-Deploy]]
