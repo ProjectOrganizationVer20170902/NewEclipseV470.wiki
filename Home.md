@@ -4,6 +4,6 @@
 
 [[新規作成|make]]
 
-[新規作成] (make)
+[新規作成] (Get-GitHub-account)
 
 [[新規作成|]]
