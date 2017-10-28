@@ -8,12 +8,12 @@
 - [[リポジトリに反映(branch)|Reflected-in-repository-(branch)]]
 
 ### コミュニティー
-- Issues立上げの諸注意
-- Pull request立上げの諸注意
-- Labels設定確認
-- Projects設定確認
-- Milestone設定確認
-- Assignees&Reviewers設定確認
+- [[Issues立上げの諸注意|Notes-on-launching-Issues]]
+- [[Pull request立上げの諸注意|Notes-on-launching-Pull-request]]
+- [[Labels設定確認|Confirm-Labels-setting]]
+- [[Projects設定確認|Confirm-Projects-setting]]
+- [[Milestone設定確認|Confirm-Milestone-setting]]
+- [[Assignees&Reviewers設定確認|Confirm-Assignees-&-Reviewers-setting]]
 
 ### 要件定義書
 - [[作成方法|How-to-make-RD]]
@@ -25,12 +25,12 @@
 
 ### システム設計書
 #### クラス設計書
-- ディレクトリ構造
+- [[パッケージ構造|Package-structure]]
 - [[作成方法|How-to-make-SS]]
 - [[作成時チェックリスト|Check-list-during-SS-creation]]
 
 #### データベース設計書
-- データベース構造
+- [[データベース構造|Database-structure]]
 - [[作成方法|How-to-make-DB]]
 - [[作成時チェックリスト|Check-list-during-DB-creation]]
 
@@ -99,10 +99,10 @@
 
 ### 開発環境構築手順<br>(管理者向け)
 - Project立上げ方法
-- wiki編集&テンプレ
-- リンク貼る時の注意
+- [[wiki編集&テンプレ|Edit-wiki-&-template]]
+- [[リンク貼る時の諸注意|Notes-on-linking]]
 - リポジトリ作成手順
-- Git flow
+- [[GitHub Flow|GitHub-Flow]]
 - データベース作成方法
 - status API 環境構築方法
 - デプロイ方法(Heroku)
