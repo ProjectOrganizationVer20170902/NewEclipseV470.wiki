@@ -35,7 +35,7 @@ coming soon
 内容変更は即ち今までの知識を消すということになり完全にNGです。<br>
 つきまして、故意的に消したことが判明した場合**即垢バン**(チームから追い出す)しますのでご了承ください。<br>
 
-なお、どうしても…等ありましたら[[こちら|Exchange-plaza-between-developers-and-managers]]より申請してください。
+なお、どうしても…や間違えて消してしまった等ありましたら[[こちら|Exchange-plaza-between-developers-and-managers]]より申請してください。
 
 
 
