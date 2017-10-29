@@ -15,7 +15,7 @@ coming soon
 ### 新規作成
 coming soon<br>
 図のお試しで貼っています。<br>
-![画像説明](wiki/images/test.jpg)
+![画像説明](images/test.png)
 
 ### リンク集の追加
 coming soon
