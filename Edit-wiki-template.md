@@ -13,7 +13,9 @@ coming soon
 coming soon
 
 ### 新規作成
-coming soon
+coming soon<br>
+図のお試しで貼っています。<br>
+![画像の説明](wiki/images/poke_cal201708_890.jpg)
 
 ### リンク集の追加
 coming soon
