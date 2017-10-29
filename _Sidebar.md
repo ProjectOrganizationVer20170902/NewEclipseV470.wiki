@@ -42,7 +42,7 @@
 ### プログラムテスト
 - [[作成方法|How-to-make-PT]]
 - [[作成時チェックリスト|Check-list-during-PT-creation]]
-- [[実施時チェックリスト|Check-list-during-PG-Implementation]]
+- [[実施時チェックリスト|Check-list-during-PT-Implementation]]
 
 ### 結合テスト
 - [[作成方法|How-to-make-IT]]
