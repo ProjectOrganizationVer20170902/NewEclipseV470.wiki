@@ -15,7 +15,7 @@ coming soon
 ### 新規作成
 coming soon<br>
 図のお試しで貼っています。<br>
-![画像の説明](wiki/images/poke_cal201708_890.jpg)
+![画像説明](wiki/images/test.jpg)
 
 ### リンク集の追加
 coming soon
