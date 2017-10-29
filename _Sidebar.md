@@ -9,7 +9,7 @@
 
 ### コミュニティー
 - [[Issues立上げの諸注意|Notes-on-launching-Issues]]
-- [[Pull request立上げの諸注意|Notes-on-launching-Pull-request]]
+- [[Pull requests立上げの諸注意|Notes-on-launching-Pull-requests]]
 - [[Labels設定確認|Confirm-Labels-setting]]
 - [[Projects設定確認|Confirm-Projects-setting]]
 - [[Milestone設定確認|Confirm-Milestone-setting]]
