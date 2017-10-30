@@ -17,6 +17,8 @@ Wikiの編集を円滑に行えるようにすることで、知識の蓄積や�
 ```md
 - [[タグに表示される部分|Link-Address]]
 ```
+目的にあったブロックがわからない場合は総合ブロックのHomeの下に追加してください(後に管理者が移動します)。<br>
+![Homeの下](images/under-home.png)
 
 ### 新規作成
 coming soon<br>
@@ -33,4 +35,3 @@ coming soon
 
 図のお試しで貼っています。<br>
 ![画像説明](images/test.png)
-
