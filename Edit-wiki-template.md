@@ -6,7 +6,7 @@
 1. [リンクが生きてるかの確認](#リンクが生きてるかの確認)
 
 ## 目的
-coming soon
+Wikiの編集を円滑に行えるようにすることで、知識の蓄積や改善を行いやすくする。
 
 ## 詳細
 ### Sidebarの追加
@@ -14,8 +14,6 @@ coming soon
 
 ### 新規作成
 coming soon<br>
-図のお試しで貼っています。<br>
-![画像説明](images/test.png)
 
 ### リンク集の追加
 coming soon
@@ -27,6 +25,8 @@ coming soon
 coming soon
 
 
+図のお試しで貼っています。<br>
+![画像説明](images/test.png)
 
 
 
