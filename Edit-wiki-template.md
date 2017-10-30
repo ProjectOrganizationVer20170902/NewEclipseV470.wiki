@@ -10,7 +10,13 @@ Wikiの編集を円滑に行えるようにすることで、知識の蓄積や�
 
 ## 詳細
 ### Sidebarの追加
-coming soon
+1. Wikiの右側にある鉛筆マークをクリック。
+![鉛筆マーク](images/pencil-mark.png)
+1. 目的にあったブロック内に新しいWikiのリンクを追加。<br>
+なお、Sidebarへの書き方は[[こちら|Notes-on-linking]]に記載されたルールに乗っ取る必要がある為、以下の四角内のテンプレをコピペして内容を変えるようにしてください。
+```md
+- [[タグに表示される部分|Link-Address]]
+```
 
 ### 新規作成
 coming soon<br>
@@ -27,6 +33,5 @@ coming soon
 
 図のお試しで貼っています。<br>
 ![画像説明](images/test.png)
-
 
 
