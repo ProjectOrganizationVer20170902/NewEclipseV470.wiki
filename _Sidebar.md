@@ -1,3 +1,6 @@
+### 総合
+- [[Home|Home]]
+
 ### 開発環境構築手順<br>(開発者向け)
 - [[GitHubアカウント入手|Get-GitHub-account]]
 - [[Pleiades(eclipse)インストール|Install-Pleiades-(eclipse)]]
@@ -107,3 +110,6 @@
 - [[データベース立ち上げ方法|How-to-set-up-Database]]
 - [[status API 環境構築方法|How-to-set-up-status-API-environment-construction]]
 - [[デプロイ方法(Heroku)|How-to-set-up-Deploy]]
+
+### 参考文献
+- [[参考文献|reference]]
