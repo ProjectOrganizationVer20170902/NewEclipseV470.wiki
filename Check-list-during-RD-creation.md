@@ -2,11 +2,21 @@
 貼り付けなければならないチェックリストは下の四角内全てになります。<br>
 コピー&ペーストで新規作成画面の指定された場所に貼り付けてください。
 ```md
-- [ ] [カミングスーン](../wiki/check-list-during-rd-creation/#カミングスーン)
+- [ ] [カミングスーン1](../wiki/check-list-during-rd-creation/#カミングスーン1)
+- [ ] [カミングスーン2](../wiki/check-list-during-rd-creation/#カミングスーン2)
+- [ ] [カミングスーン3](../wiki/check-list-during-rd-creation/#カミングスーン3)
 ```
+
 ## 目的
 coming soon
+
 ## 詳細
-### カミングスーン
-coming soon
+### カミングスーン1
+coming soon1
+
+### カミングスーン2
+coming soon2
+
+### カミングスーン3
+coming soon3
 <br>
