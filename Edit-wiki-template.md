@@ -53,7 +53,30 @@ coming soon3
 #### チェックリストwikiテンプレート1
 新規Issueや新規Pull requestを立ち上げる際に貼り付けるチェックリストを作る場合は以下のテンプレートをご利用ください。
 `````md
+## チェック項目
+貼り付けなければならないチェックリストは下の四角内全てになります。<br>
+コピー&ペーストで新規作成画面の指定された場所に貼り付けてください。
+```md
+- [ ] [カミングスーン1](../wiki/check-list-during-it-creation/#カミングスーン1)
+- [ ] [カミングスーン2](../wiki/check-list-during-it-creation/#カミングスーン2)
+- [ ] [カミングスーン3](../wiki/check-list-during-it-creation/#カミングスーン3)
+```
 
+## 目的
+coming soon
+
+## 詳細
+### カミングスーン1
+coming soon
+<br><br><br><br><br><br><br><br><br><br>
+
+### カミングスーン2
+coming soon
+<br><br><br><br><br><br><br><br><br><br>
+
+### カミングスーン3
+coming soon
+<br><br><br><br><br><br><br><br><br><br>
 `````
 #### チェックリストwikiテンプレート2
 status checksで利用するチェックリストを作る場合は以下のテンプレートをご利用ください。
