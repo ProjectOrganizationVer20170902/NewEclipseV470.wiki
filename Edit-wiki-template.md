@@ -57,9 +57,9 @@ coming soon3
 貼り付けなければならないチェックリストは下の四角内全てになります。<br>
 コピー&ペーストで新規作成画面の指定された場所に貼り付けてください。
 ```md
-- [ ] [カミングスーン1](../wiki/check-list-during-it-creation/#カミングスーン1)
-- [ ] [カミングスーン2](../wiki/check-list-during-it-creation/#カミングスーン2)
-- [ ] [カミングスーン3](../wiki/check-list-during-it-creation/#カミングスーン3)
+- [ ] [カミングスーン1](../wiki/xxxxxxxxxxxxxxxxx/#カミングスーン1)
+- [ ] [カミングスーン2](../wiki/xxxxxxxxxxxxxxxxx/#カミングスーン2)
+- [ ] [カミングスーン3](../wiki/xxxxxxxxxxxxxxxxx/#カミングスーン3)
 ```
 
 ## 目的
@@ -78,6 +78,8 @@ coming soon
 coming soon
 <br><br><br><br><br><br><br><br><br><br>
 `````
+xxxxxxxxxxxxxxxxxは各々のwikiのリンク名です。基本的にはwikiのタイトル名ですが、アルファベットの大文字は小文字に変換等色々制約があるので注意が必要です。詳しくは[[こちら|Notes-on-linking]]をご覧ください。
+
 #### チェックリストwikiテンプレート2
 status checksで利用するチェックリストを作る場合は以下のテンプレートをご利用ください。
 `````md
